@@ -1,6 +1,3 @@
-# Welcome to the CaseStudy1 wiki!
-This is the ASK page of the Case Study 1 (Capstone project of the Google Analytics Certificate).
-
 ## **BUSINESS TASK**
 
 ### **MAIN PROBLEM**
