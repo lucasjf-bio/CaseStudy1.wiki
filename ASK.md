@@ -4,7 +4,7 @@ This is the ASK page of the Case Study 1 (Capstone project of the Google Analyti
 ## **BUSINESS TASK**
 
 ### **MAIN PROBLEM**
-Increase the number of annual memberships for a bike-sharing business (Cyclistic fictitious company).
+Increase the number of annual memberships for a bike-sharing business (Cyclistic fictional company).
 
 ### **SPECIFIC PROBLEM**
 _BUSINESS TASK STATEMENT:_
