@@ -21,3 +21,6 @@ Files have been uploaded to the BigQuery under the project "casestudy1".
 - end_lat FLOAT : latitude of start station
 - end_lng FLOAT : longitude of start station
 - member_casual	STRING : annual member or casual rider
+
+### WORKING WITH THE DATA
+A code combining all the data together with UNION ALL was developed and saved to the main page
