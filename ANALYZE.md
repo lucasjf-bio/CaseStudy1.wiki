@@ -29,5 +29,8 @@ The aggregated data was copied into spreadsheets. The data will be further manip
 However, the difference is not much bigger during the weekdays, but casual riders use the bikes more during the weekends.
 
 4) Busiest days and busiest stations have been found:
-- The 20 busiest days for casual riders are during the weekends; for member riders, the days with the largest number of users are mostly during the weekdays.
--    
+- The 20 busiest days for casual riders are during the weekends; for member riders, the days with the largest number of users are mostly during the week.
+- The station in the shore area and the parks areas are the most used by the casual riders. The most used stations by the members are in the university area.
+
+## Data and Codes
+The codes used to retrieve data from the tables, the .RMD file from RStudio, the spreadsheet and the notebook (with the heatmaps) are in this GitHub.
