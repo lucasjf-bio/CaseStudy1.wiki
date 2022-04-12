@@ -1,5 +1,6 @@
 ## PRESENTATION
 A presentation was created with Google Sheets.
+
 The interactive maps can be accessed on a [Kaggle notebook](https://www.kaggle.com/code/lucasfalarz/casestudy1-heatmap/notebook?scriptVersionId=92754326).
 
 ## CASUAL VS MEMBERS
